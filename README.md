@@ -1,7 +1,16 @@
-# 420 Consejos para salir de la verga
+# 420 consejos para salir de la verga
 
-Libro web de **Michael Navarro Hernández**.
+Edición web gratuita del libro de **Michael Navarro Hernández**: consejos irreverentes que tratan la tristeza.
 
-Los 420 consejos (de 4:20 a 0:01), con prólogo, paginación y consejo aleatorio.
+**Leer en línea:** https://cuentero13.github.io/420-Consejos-para-salir-de-la-verga/
 
-Ver en vivo con GitHub Pages: Settings → Pages → Deploy from a branch → `main`.
+## Detalles técnicos
+
+- Sitio estático en un solo `index.html`, publicado con GitHub Pages.
+- `print.css`: al imprimir o guardar como PDF, el libro sale limpio, sin navegación.
+- `llms.txt`: resumen del sitio para buscadores con IA.
+
+## Autor
+
+Michael Navarro Hernández — narrador oral y escritor costarricense.
+Portafolio: https://cuentero13.github.io/Portafolio-Michael-Navarro-Hernandez/
